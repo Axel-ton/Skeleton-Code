@@ -27,4 +27,4 @@ At present, `Zombie code.zc` is a conceptual text artifact, not an executable pr
 
 ## Intellectual property
 
-The repository contains creative documentation and a format concept. The existing license file governs reuse; review it before copying or adapting the material. No claim is made that a parser or runtime currently exists.
+The repository contains creative documentation and a format concept. The root LICENSE is a CC0 1.0 Universal dedication, which is intended to permit broad reuse, including commercial reuse, to the extent legally possible. This is materially different from an all-rights-reserved policy; confirm that the dedication was intentional before relying on it. No claim is made that a parser or runtime currently exists.
